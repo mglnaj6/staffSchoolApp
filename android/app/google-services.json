@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "897026245835",
+    "project_id": "eschool-4148d",
+    "storage_bucket": "eschool-4148d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897026245835:android:3c42b91f914987a119074e",
+        "android_client_info": {
+          "package_name": "com.room.saasschool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGdGUpDXq8vJwyBehNwAcEzSWcuiiJPnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897026245835:android:b916a22da5b19d3819074e",
+        "android_client_info": {
+          "package_name": "com.room.staffschool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGdGUpDXq8vJwyBehNwAcEzSWcuiiJPnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
